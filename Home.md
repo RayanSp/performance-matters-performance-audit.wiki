@@ -36,14 +36,17 @@ De total blocking time somt de tijd op tussen de FCP en de tijd tot interactie.
 
 Dit geeft aan hoelang het duurt voordat de belangrijke content is geladen op de website, dit is bij de gemeente Diemen 3.2 seconde. Dit zou dus nog beter kunnen.
 
+Hieronder is te zien hoe dit verbeterd kan worden. 
+
+<img width="802" alt="Schermafbeelding 2023-04-20 om 09 52 48" src="https://user-images.githubusercontent.com/112861069/233298237-592e576a-84e3-41c3-b255-f2bccf21692c.png">
+
+
 
 ### Cumelative lay-out shift. 
 
 Dit is een metric die de visuele stabilieit in de gaten houd tijdens het laden. Wanneer de pagina nog laadt bestaat de kans dat elementen eventueel kunnen verspringen. Bij de website van gemeente Diemen is dit 0, dus dat is helemaal in orde.  
 
 
-
-<img width="802" alt="Schermafbeelding 2023-04-20 om 09 52 48" src="https://user-images.githubusercontent.com/112861069/233298237-592e576a-84e3-41c3-b255-f2bccf21692c.png">
-
+## Algemene verbeterpunten voor een hogere performance score
 
 <img width="801" alt="Schermafbeelding 2023-04-20 om 09 53 05" src="https://user-images.githubusercontent.com/112861069/233298300-b35e8a13-503e-45c4-a866-91d3c272c329.png">
