@@ -4,6 +4,11 @@
 <img width="453" alt="Schermafbeelding 2023-04-20 om 09 52 35" src="https://user-images.githubusercontent.com/112861069/233298128-1fcf9849-eda2-4846-ace3-b525dd803fd5.png">
 
 
+## Metrics
+
+De performance is gebaseerd op onderstaande metrics, in 2 van deze metrics zit zeker verbetering. Ik heb onderzocht hoe dit beter kan. 
+
+
 <img width="798" alt="Schermafbeelding 2023-04-20 om 09 51 54" src="https://user-images.githubusercontent.com/112861069/233298183-f6db594b-fc9c-4e7a-ae8f-445d73303ad2.png">
 
 
